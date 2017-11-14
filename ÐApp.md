@@ -11,9 +11,9 @@ ETH and sometimesreferred to by the Old English Ð
 * It is an open-source public, blockchain-based distributed computing platform which features smart **contracts** functionality, also called scripting. 
 * It provides a decentralized Turing-complete virtual machine, the Ethereum Virtual Machine (EVM), which execute scripts using an international network of public nodes. 
 * ÐApps are more flexible, transparent, distributed, and resilient and have a better incentivized structure software model.
+* A Ðapp is an application that has its back-end code running on a peer-to-peer network instead of a centralized machine. A Ðapp can have front-end code written in any way you desire and Ethereum has created a web3.js library to be used for Ðapp development.
 
 
-## Useful Ðapp Patterns
 - 3 ways of instantiating web3:   
 https://gist.github.com/frozeman/fbc7465d0b0e6c1c4c23
 
@@ -26,9 +26,12 @@ https://gist.github.com/ethers/2d8dfaaf7f7a2a9e4eaa
 
 ## Typically Ðapp Structure with web3.js
 ![Ðapp Structure with web3.js](https://cdn-images-1.medium.com/max/1600/1*mjLjsv95l0IqdkXI1CnrqA.png)
+- **Frontend** provides a user interface
+- **Backend** executes the computation and storage.
 
 ## Reference
 * https://www.reddit.com/r/ethereum/comments/5blnhv/why_do_people_often_write_%C3%B0app_instead_of_dapp/
 * https://www.stateofthedapps.com/whats-a-dapp
 * https://github.com/ethereum/wiki/wiki/Useful-%C3%90app-Patterns
 * https://medium.com/hci-wvu/how-to-build-your-first-%C3%B0app-fe0c89d8f95f
+* https://steemit.com/ethereum/@daynewright/learning-crypto-what-is-a-dapp
