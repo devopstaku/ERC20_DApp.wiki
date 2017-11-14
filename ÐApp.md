@@ -29,6 +29,11 @@ https://gist.github.com/ethers/2d8dfaaf7f7a2a9e4eaa
 - **Frontend** provides a user interface
 - **Backend** executes the computation and storage.
 
+### Smart Contract 
+- Smart contracts are the user-defined applications that enumerate rules controlling the transaction and are stored in the blockchain. 
+- Smart contracts consist of program codes, a storage file, and an account balance. 
+- They can read and execute other contracts, make decisions, store data and send ether to others.
+
 ## Reference
 * https://www.reddit.com/r/ethereum/comments/5blnhv/why_do_people_often_write_%C3%B0app_instead_of_dapp/
 * https://www.stateofthedapps.com/whats-a-dapp
