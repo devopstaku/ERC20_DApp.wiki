@@ -13,8 +13,19 @@ ETH and sometimesreferred to by the Old English Ð
 * ÐApps are more flexible, transparent, distributed, and resilient and have a better incentivized structure software model.
 
 
+## Useful Ðapp Patterns
+- 3 ways of instantiating web3:   
+https://gist.github.com/frozeman/fbc7465d0b0e6c1c4c23
+
+- Contract deployment by code:    
+(Outdated, use `web3.contract(abiArray).new({}, function(e, res){...})`)
+https://gist.github.com/frozeman/655a9325a93ac198416e
+
+- Test a contract transaction with a `call` before actually sending:
+https://gist.github.com/ethers/2d8dfaaf7f7a2a9e4eaa
 
 
 ## Reference
 * https://www.reddit.com/r/ethereum/comments/5blnhv/why_do_people_often_write_%C3%B0app_instead_of_dapp/
 * https://www.stateofthedapps.com/whats-a-dapp
+* https://github.com/ethereum/wiki/wiki/Useful-%C3%90app-Patterns
