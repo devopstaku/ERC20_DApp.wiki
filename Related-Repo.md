@@ -11,6 +11,7 @@ $ `pyenv shell dapp` or `npm config set python /path/to/executable/python2.7`
 - Study MyEtherWallet for comparison ?
 - How to test this App?
   - http://facebook.github.io/jest/
+  - https://reactjs.org/docs/test-utils.html#mockcomponent
 
 ### ToRead
 - Backend: https://github.com/blockchainbox/
