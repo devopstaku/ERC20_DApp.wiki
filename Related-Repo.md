@@ -12,6 +12,7 @@ $ `pyenv shell dapp` or `npm config set python /path/to/executable/python2.7`
 - How to test this App?
   - http://facebook.github.io/jest/
   - https://reactjs.org/docs/test-utils.html#mockcomponent
+- MetaMask
 
 ### ToRead
 - Backend: https://github.com/blockchainbox/
