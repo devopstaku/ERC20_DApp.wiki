@@ -13,6 +13,8 @@ $ `pyenv shell dapp` or `npm config set python /path/to/executable/python2.7`
   - http://facebook.github.io/jest/
   - https://reactjs.org/docs/test-utils.html#mockcomponent
 - MetaMask
+- After Simple Trial, Upload Functionalities seems little tricky
+
 
 ### ToRead
 - Backend: https://github.com/blockchainbox/
