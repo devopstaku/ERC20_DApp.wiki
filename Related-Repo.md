@@ -1,5 +1,12 @@
 ## 1st Reference 
 - Frontend: https://github.com/PhyrexTsai/react-dapp
+- on Mac OS
+```
+$ `npm install -g node-gyp`
+$ `pyenv shell dapp` or `npm config set python /path/to/executable/python2.7`
+
+```
+
 - Backend: https://github.com/blockchainbox/
 - Blockchain: https://github.com/cryptoabs/
 - Server
