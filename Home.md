@@ -5,3 +5,6 @@ Welcome to the ERC20_DApp wiki!
 - [[ ERC20 ]]
 - [[ Related Repo ]]
 - [[ React Basic Knowledge ]]
+
+## Before Develop
+- [[ ETH for testing under development ]]
