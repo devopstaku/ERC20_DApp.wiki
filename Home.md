@@ -8,3 +8,6 @@ Welcome to the ERC20_DApp wiki!
 
 ## Before Develop
 - [[ ETH for testing under development ]]
+
+## Study
+- [[ MetaMask Chrome extension study ]]
